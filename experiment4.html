@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body alig="center">
+                     <form action="./responsr.html" target="blank" name="hotel room booking form" method="">
+                        <fieldset>
+                            <legend align="center"><b>hotel room booking form</b></legend>
+                            <label for="name">full name:</label>
+                            <input type="text" id="name" name="name" placeholder="enter your name" required>
+                            <br></br>
+                            <label for="email">email:</label>
+                            <input type="email" id="email" name="email" placrholder="enter your email" required>
+                            <br></br>
+                            <label for="tel">phone</label>
+                            <input type="tel" id="tel" name="tel" placeholder="enter your phone number" required>
+                            <br></br>
+                            <label for="cid">check-in date:</label>
+                            <input type="date" id="cid" name="cid" required>
+                            <br></br>
+                            <label for="cod">check-out date:</label>
+                            <input type="date" id="cod" name="cod" required>
+                            <br></br>
+                            <label for="room">room type</label>
+                            <select id="room" name="room">
+                                <option value="none" select disabled>select an option</option>
+                                <option value="s">single room</option>
+                                <option value="d">double room</option>
+                                <option value="f">family room</option>
+                            </select>
+                            <br></br>
+                            <label for="quests">number of guests:</label>
+                            <input type="number" id="guests" name="guests" min="1" move="10" required>
+                            <br></br>
+                            <label for="requests">special requests:</label><br>
+                            <textarea id="requests" name="requests" rows="4" cols="50" placeholder="enter any special requests here..."></textarea>
+                            <br></br>
+                            <input type="submit" value="book now">
+                            <input type="reset" value="reset"
+                        </fieldset>
+                     </form>
+</body>
+</html>

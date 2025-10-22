@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <form action="./resronse.html"
+    target="blank"name="biodata"
+    method="get"
+    <fieldset>
+        <legend>biodata</legend>
+        <label for="name">Name</label>
+        <input type="text" id="name"
+        name="name" placeholder="enter your name"required>
+        <br></br>
+        <label for="dob">dob</label>
+        <input type="text" id="dob"required>
+        <br></br>
+        <label for="attempt">attempt</label>
+        <input type="nummber"
+        name="attempt" id="attempt"
+        min="1" max="10" required>
+        <br></br>
+        <label for="email">email</label>
+        <input type="email" name="email" id="email"
+        placeholder="entr your email"required>
+        <br></br>
+        <label for="tel">phone</label>
+        <input type="tel" name="tel" id="tel" placeholder="enter your phone nummber" required>
+        <br></br>
+        <label for="add">address</label>
+        <textarea name="text" id="add" rows="5" cols="50" required></textarea>
+        <br></br>
+        <label for="gender">gender</label>
+        <input type="radio" id="male" required> 
+        <label for="male">male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">female</label>
+        <br></br>
+        <label for="check">vehicle U have</label>
+        <input type="checkbox" id="bike" name="vehicle1" value="bike">
+        <label for="bike">bike</label>
+        <input type="checkbox" id="car" name="vehicle2" value="car">
+        <label for="car">car</label>
+        <br></br>
+        <label for="pass">password</label>
+        <input type="password" id="pass" name="pass" placeholder="enter your password" required>
+        <br></br>
+        <label for="select">select for programming language</label>
+        <select name="select" id="select"
+        <option><select your option/option>
+            <optgroup label="programming languages"><option value="c">c</option>
+                <option value="java">java</option>
+                <option value="c++">C++</option>
+                <option value="python">python</option>
+                <optgroup label="web language">
+                    <option value="javascript">javascript</option>
+                        <option value="html">html</option>
+                        <option value="css"CSS></option>
+                        </optgroup>
+                    </select>
+                    <br></br>
+                    <label for="file">upload file</label>
+                    <input tpe="file" id="file" name="file" required/>
+                     <br></br>
+                     <label for="appoint">appoint</label>
+                     <input type="time" id="appoint" name="appoint" required/>
+                     <br></br>
+                     <input type="submit">
+                     <input type="reset">
+                </fieldset>
+                </form>
+</body>
+</html>
